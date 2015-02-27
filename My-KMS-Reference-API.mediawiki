@@ -9,3 +9,5 @@ www.att.com/kmsapi
 ## Versioning
 API versioning is required. Major versions will be included in the url using "v" followed by a whole number. A new Major Version is required if the changes will break the previous version. Sub versions, i.e. changes that do break anything, will be identified by a custom HTTP request header when required. So our KMS API url now looks something like this:
 www.att.com/kmsapi/v1/
+
+
